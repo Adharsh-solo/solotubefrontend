@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/solotubefrontend/static/css/main.88add9e0.css",
+    "main.js": "/solotubefrontend/static/js/main.fe2fb826.js",
+    "static/js/453.20359781.chunk.js": "/solotubefrontend/static/js/453.20359781.chunk.js",
+    "static/media/poster2.webp": "/solotubefrontend/static/media/poster2.ae0750ce171c6d3e30b2.webp",
+    "static/media/main.jpg": "/solotubefrontend/static/media/main.e68aa1c0251878a22942.jpg",
+    "static/media/logo.png": "/solotubefrontend/static/media/logo.ebfb6071a4bed5946543.png",
+    "index.html": "/solotubefrontend/index.html",
+    "main.88add9e0.css.map": "/solotubefrontend/static/css/main.88add9e0.css.map",
+    "main.fe2fb826.js.map": "/solotubefrontend/static/js/main.fe2fb826.js.map",
+    "453.20359781.chunk.js.map": "/solotubefrontend/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88add9e0.css",
+    "static/js/main.fe2fb826.js"
+  ]
+}
