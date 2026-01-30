@@ -1,0 +1,117 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: #120b0b;
+    height: 50px;
+  }
+  
+  /* LEFT */
+  .navbar .navleft img {
+    width: 100px;
+    height: auto;
+  }
+  
+  /* CENTER */
+  .navbar .navcentre ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+  }
+  
+  .navbar .navcentre ul li {
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+  }
+  
+  .navbar .navright{
+    display: flex;
+  }
+  .navbar .navright img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin-left: 20px;
+    color: white;
+    border-color: white;
+  }
+  
+  /* HAMBURGER ICON */
+  /* Existing styles remain same */
+
+/* Desktop-only icons */
+.desktop-only {
+    display: block;
+  }
+  
+  /* Hamburger hidden by default */
+  .hamburger {
+    display: none;
+  }
+  
+  /* 📱 MOBILE VIEW */
+  @media (max-width: 768px) {
+    .navbar .navcentre {
+      display: none;
+    }
+    .desktop-only {
+      display: none;
+    }
+  
+    .hamburger {
+      display: block;
+    }
+  }
+  
+  /* MOBILE MENU */
+  .mobile-menu {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background: white;
+    margin-top: 30px;
+    transform: translateY(-20px);
+    transition: all 0.35s ease;
+  }
+  
+  
+  .mobile-menu ul {
+    list-style: none;
+    padding: 10px 20px;
+    text-align: center;
+  }
+  
+  .mobile-menu li {
+    padding: 15px 0;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+    cursor: pointer;
+  }
+  
+  /* Icons row */
+  .mobile-icons {
+    display: flex;
+    gap: 25px;
+    padding-top: 20px;
+    
+  }
+  
+  .mobile-icons img {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    margin-left: 95px;
+  }
+  
